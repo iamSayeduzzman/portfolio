@@ -359,15 +359,6 @@ function renderEducation() {
       <div style="display: inline-block; background: rgba(255, 255, 255, 0.2); color: #ffffff; padding: 6px 15px; border-radius: 20px; font-size: 0.9rem; width: fit-content; margin: 5px 0;">
         📅 ${edu.duration}
       </div>
-      
-      <p style="margin: 5px 0 0 0; color: #000000; font-size: 1.1rem;">
-        <strong>CGPA:</strong> <span style="color: #ffffff; font-weight: bold;">${edu.cgpa}</span>
-      </p>
-      
-      <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.3);">
-        <strong style="color: #ffffff; display: block; margin-bottom: 8px; font-size: 1.1rem;">Final Year Project:</strong>
-        <p style="margin: 0; color: #000000; line-height: 1.6; font-size: 1rem;">${edu.project}</p>
-      </div>
 
     </div>
   `).join("");
