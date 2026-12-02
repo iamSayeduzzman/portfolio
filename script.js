@@ -3,8 +3,6 @@ const educationData = [
     degree: "Bachelor of Science (B.Sc) in Software Engineering",
     institution: "Daffodil International University",
     duration: "January 2022 - December 2025",
-    cgpa: "3.25",
-    project: "Shadcn-Dashboard-Starter Dashboard UI with features based folder structure",
   },
 ];
 
@@ -67,7 +65,15 @@ const experienceData = [
 ];
 
 const projects = [
-   {
+      {
+    title: "ZOZO, your personal AI voice assistant",
+    category: "app-dev",
+    icon: "🤖",
+    description: "Developed an AI-powered voice assistant using the Google Gemini API, featuring real-time voice interaction, intelligent conversational responses, and WebSocket-based communication. Implemented voice interruption (barge-in), allowing users to interrupt the assistant while it is speaking.",
+    tags: ["Python", "FastAPI", "JavaScript", "WebSocket", "Google Gemini API", "HTML & CSS"],
+    github: "https://github.com/iamSayeduzzman/ZOZO-AI-ASSISTANT",
+  },
+  {
     title: "Expense Tracker",
     category: "web-dev",
     icon: "💸💳🔎",
